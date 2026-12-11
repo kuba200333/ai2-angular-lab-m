@@ -4,8 +4,22 @@
       "id": "2",
       "title": "Hello Again World",
       "deadline": "2000-01-01",
-      "completed": false,
+      "completed": true,
       "archived": false
+    },
+    {
+      "title": "lab ai2",
+      "deadline": "2026-12-30",
+      "completed": false,
+      "archived": false,
+      "id": "SD3q1-0CO68"
+    },
+    {
+      "title": "ai2 zad",
+      "deadline": "2026-12-01",
+      "completed": true,
+      "archived": true,
+      "id": "WpPnlu5s5kc"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

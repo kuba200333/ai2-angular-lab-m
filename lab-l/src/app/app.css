@@ -26,3 +26,6 @@ nav a {
 nav a.active {
   text-decoration: underline;
 }
+.spacer {
+  flex: 1 1 auto;
+}
